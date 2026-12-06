@@ -10,7 +10,9 @@ Computer & Information student at Beni Suef University, expected 2027. Currently
 
 ### Food Rescue
 A platform connecting people with surplus food to people who need it. Donors post what is available and where; receivers within 10 km reserve it; contact details stay hidden until pickup is confirmed. Arabic and English, with full RTL support.
+
 `Next.js` `TypeScript` `Prisma` `SQLite` `Tailwind`
+
 Team project. I built the donor dashboard: stats counted from the database on page load, the reservation flow, and the server-side rule that decides when phone numbers become visible.
 [Repository](https://github.com/mhady8736/Food_Rescue)
 
